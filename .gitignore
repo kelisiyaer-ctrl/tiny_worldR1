@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+
+# 外部大文件 / 缓存 / 权重(不入库,见 README)
+*.safetensors
+*.pth
+*.bin
+*.ckpt
+hf_cache/
+logs/
+*.log
+SANA-WM_bidirectional/
+Sana/
+World-R1/
+gemma-2-2b-it/
+dataset_grpo/images/
+
+# 备份 / 临时
+*.bak
+*.bak_*
+_tmp_upload/
